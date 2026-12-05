@@ -17,6 +17,7 @@ const FIXED_PASSWORD = 'STSS2027'
 const AUTH_STORAGE_KEY = 'smk_st_thomas_logged_in'
 
 const ALL_CLASSES = [
+  
   '1 Amethyst', '1 Sapphire',
   '2 Amethyst', '2 Sapphire',
   '3 Amethyst', '3 Sapphire',
