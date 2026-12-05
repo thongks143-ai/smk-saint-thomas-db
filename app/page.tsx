@@ -549,7 +549,7 @@ export default function StudentManagerApp() {
                 autoComplete="current-password"
                 value={loginPassword}
                 onChange={e => setLoginPassword(e.target.value)}
-                style={{ ...styles.darkGlassInput, width: '100%', paddingRight: '58px' }}
+                style={{ ...styles.darkGlassInput, width: '100%', boxSizing: 'border-box', paddingRight: '58px' }}
               />
               <button
                 type="button"
@@ -1765,13 +1765,13 @@ export default function StudentManagerApp() {
                   Add Graduated Student & Certificate
                 </div>
 
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '16px 36px' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '16px' }}>
                   <div>
                     <label style={styles.darkLabel}>STUDENT FULL NAME *</label>
                     <input
                       required
                       placeholder="Enter full name"
-                      style={{ ...styles.darkGlassInput, width: '100%', marginTop: '4px' }}
+                      style={{ ...styles.darkGlassInput, width: '100%', boxSizing: 'border-box', marginTop: '4px' }}
                       value={oldStudentForm.full_name}
                       onChange={e => setOldStudentForm({ ...oldStudentForm, full_name: e.target.value })}
                     />
@@ -1782,7 +1782,7 @@ export default function StudentManagerApp() {
                     <input
                       required
                       placeholder="e.g. 000000000000"
-                      style={{ ...styles.darkGlassInput, width: '100%', marginTop: '4px' }}
+                      style={{ ...styles.darkGlassInput, width: '100%', boxSizing: 'border-box', marginTop: '4px' }}
                       value={oldStudentForm.ic_number}
                       onChange={e => setOldStudentForm({ ...oldStudentForm, ic_number: e.target.value })}
                     />
@@ -1796,7 +1796,7 @@ export default function StudentManagerApp() {
                       min="1990"
                       max="2099"
                       placeholder="e.g. 2026"
-                      style={{ ...styles.darkGlassInput, width: '100%', marginTop: '4px' }}
+                      style={{ ...styles.darkGlassInput, width: '100%', boxSizing: 'border-box', marginTop: '4px' }}
                       value={oldStudentForm.graduation_year}
                       onChange={e => setOldStudentForm({ ...oldStudentForm, graduation_year: e.target.value })}
                     />
@@ -1806,7 +1806,7 @@ export default function StudentManagerApp() {
                     <label style={styles.darkLabel}>GRADUATED CLASS</label>
                     <input
                       placeholder="e.g. 5 Amethyst"
-                      style={{ ...styles.darkGlassInput, width: '100%', marginTop: '4px' }}
+                      style={{ ...styles.darkGlassInput, width: '100%', boxSizing: 'border-box', marginTop: '4px' }}
                       value={oldStudentForm.last_class}
                       onChange={e => setOldStudentForm({ ...oldStudentForm, last_class: e.target.value })}
                     />
@@ -1816,7 +1816,7 @@ export default function StudentManagerApp() {
                     <label style={styles.darkLabel}>CONTACT PHONE</label>
                     <input
                       placeholder="+60123456789"
-                      style={{ ...styles.darkGlassInput, width: '100%', marginTop: '4px' }}
+                      style={{ ...styles.darkGlassInput, width: '100%', boxSizing: 'border-box', marginTop: '4px' }}
                       value={oldStudentForm.phone}
                       onChange={e => setOldStudentForm({ ...oldStudentForm, phone: e.target.value })}
                     />
@@ -1828,7 +1828,7 @@ export default function StudentManagerApp() {
                       type="file"
                       accept=".pdf,.png,.jpg,.jpeg,.webp"
                       onChange={e => setOldCertFile(e.target.files?.[0] || null)}
-                      style={{ ...styles.darkGlassInput, width: '100%', marginTop: '4px', padding: '8px 10px' }}
+                      style={{ ...styles.darkGlassInput, width: '100%', boxSizing: 'border-box', marginTop: '4px', padding: '8px 10px' }}
                     />
                   </div>
                 </div>
